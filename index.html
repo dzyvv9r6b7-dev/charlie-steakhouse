@@ -7,9 +7,35 @@
     <title>Restaurant Website</title>
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <h1>CHARLIE STEAKHOUSE</h1>
-    <p>ยินดีต้อนรับสู่ร้านอาหารของเรา</p>
+<body> <nav class="navbar">
+    <div class="logo">CHARLIE</div>
+
+    <div class="nav-links">
+        <a href="#home">HOME</a>
+        <a href="#menu">MENU</a>
+        <a href="#about">ABOUT</a>
+        <a href="#contact">CONTACT</a>
+    </div>
+</nav>
+    <section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="hero-subtitle">
+            THE PREMIUM DINING EXPERIENCE
+        </p>
+
+        <h1>CHARLIE STEAKHOUSE</h1>
+
+        <p>สัมผัสรสชาติสเต๊กระดับพรีเมียม</p>
+
+        <button onclick="document.getElementById('menuButton').scrollIntoView({behavior: 'smooth'})">
+            EXPLORE MENU
+        </button>
+
+    </div>
+
+</section>
     <h2>เมนูแนะนำ</h2>
 <img src="images/steak.png" alt="Grilled Ribeye Steak">
     <p>Grilled Steak - 299 บาท</p>
@@ -21,12 +47,101 @@
 
     <h2>OUR MENU</h2>
 
-    <p>Grilled Ribeye Steak - 299 บาท</p>
-    <p>Premium Tenderloin - 459 บาท</p>
-    <p>Grilled Salmon - 259 บาท</p>
-    <p>Mashed Potato - 89 บาท</p>
+    
+<div class="menu-grid">
+
+    <div class="menu-card">
+        <img src="images/steak.png" alt="Ribeye Steak">
+        <h3>Grilled Ribeye Steak</h3>
+        <p>สเต๊กริบอายย่าง หอมฉ่ำ</p>
+        <span class="price">฿299</span>
+    </div>
+
+    <div class="menu-card">
+        <img src="images/tenderloin.png" alt="Premium Tenderloin">
+        <h3>Premium Tenderloin</h3>
+        <p>เนื้อสันในนุ่มระดับพรีเมียม</p>
+        <span class="price">฿459</span>
+    </div>
+
+    <div class="menu-card">
+        <img src="images/salmon.png" alt="Grilled Salmon">
+        <h3>Grilled Salmon</h3>
+        <p>แซลมอนย่างหอมกรุ่น</p>
+        <span class="price">฿259</span>
+    </div>
+
+    <div class="menu-card">
+        <img src="images/potato.png" alt="Mashed Potato">
+        <h3>Mashed Potato</h3>
+        <p>มันบดเนื้อเนียน หอมเนย</p>
+        <span class="price">฿89</span>
+    </div>
 
 </div>
+
+
+</div>
+<section id="about" class="about-section">
+
+    <p class="about-subtitle">OUR STORY</p>
+
+    <h2>ABOUT US</h2>
+
+    <div class="gold-line"></div>
+
+    <p class="about-description">
+        CHARLIE STEAKHOUSE ถ่ายทอดความหลงใหล
+        ในรสชาติอาหารผ่านวัตถุดิบคุณภาพ
+        และความพิถีพิถันในทุกจาน
+        เพื่อสร้างประสบการณ์มื้ออาหารที่น่าประทับใจ
+    </p>
+
+    <p class="about-signature">
+        Crafted with Passion. Served with Pride.
+    </p>
+
+</section>
+<section id="contact" class="contact-section">
+
+    <p class="about-subtitle">GET IN TOUCH</p>
+
+    <h2>CONTACT US</h2>
+
+    <div class="gold-line"></div>
+
+    <div class="contact-grid">
+
+        <div class="contact-item">
+            <h3>LOCATION</h3>
+            <p>Chiang Rai, Thailand</p>
+        </div>
+
+        <div class="contact-item">
+            <h3>OPENING HOURS</h3>
+            <p>Everyday</p>
+            <p>11:00 - 22:00</p>
+        </div>
+
+        <div class="contact-item">
+            <h3>CONTACT</h3>
+            <p>08X-XXX-XXXX</p>
+        </div>
+
+    </div>
+
+    <button onclick="alert('ระบบจองโต๊ะยังไม่เปิดให้บริการ')">
+        RESERVE A TABLE
+    </button>
+
+</section>
+
+<footer class="footer">
+    <h2>CHARLIE</h2>
+    <p>Premium Steakhouse Experience</p>
+    <p>© 2027 Charlie Steakhouse. All rights reserved.</p>
+</footer>
 <script src="script.js"></script>
 </body>
+
 </html>

@@ -65,3 +65,286 @@ img {
         max-width: 300px;
     }
 }
+/* Navigation Bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #111111;
+    border-bottom: 1px solid #d4af37;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #d4af37;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d4af37;
+}
+/* Hero Section */
+
+.hero {
+    min-height: 75vh;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.65)
+    ), url("images/steak.png");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: clamp(28px, 5vw, 60px);
+    letter-spacing: 3px;
+}
+
+.hero-subtitle {
+    color: #d4af37;
+    font-size: 14px;
+    letter-spacing: 4px;
+}
+
+.hero button {
+    background-color: #d4af37;
+    color: #111111;
+    padding: 16px 35px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.menu-card {
+    background: #222222;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #333333;
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+    border-color: #d4af37;
+}
+
+.menu-card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: center 80%;
+    border-radius: 10px;
+}
+
+.menu-card h3 {
+    color: #d4af37;
+}
+
+.price {
+    color: #d4af37;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.about-section {
+    padding: 100px 20px;
+    background: #191919;
+    text-align: center;
+    margin-top: 60px;
+}
+
+.about-subtitle {
+    color: #d4af37;
+    letter-spacing: 5px;
+    font-size: 14px;
+}
+
+.about-section h2 {
+    font-size: 42px;
+    color: #ffffff;
+    letter-spacing: 3px;
+}
+
+.gold-line {
+    width: 70px;
+    height: 2px;
+    background: #d4af37;
+    margin: 25px auto;
+}
+
+.about-description {
+    max-width: 700px;
+    margin: 30px auto;
+    line-height: 2;
+    color: #cccccc;
+    font-size: 18px;
+}
+
+.about-signature {
+    color: #d4af37;
+    font-style: italic;
+    margin-top: 30px;
+}
+.contact-section {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.contact-section h2 {
+    color: white;
+    font-size: 42px;
+    letter-spacing: 3px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1000px;
+    margin: 50px auto;
+    gap: 30px;
+}
+
+.contact-item h3 {
+    color: #d4af37;
+    letter-spacing: 2px;
+}
+
+.contact-item p {
+    color: #cccccc;
+    line-height: 1.8;
+}
+
+.footer {
+    background: #0d0d0d;
+    border-top: 1px solid #d4af37;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.footer h2 {
+    color: #d4af37;
+    letter-spacing: 8px;
+}
+
+.footer p {
+    color: #999999;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 768px) {
+
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    .navbar {
+        flex-direction: column;
+        padding: 20px 10px;
+        gap: 20px;
+    }
+
+    .nav-links {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+        margin: 0;
+    }
+
+    .hero {
+        min-height: 65vh;
+        height: auto;
+        padding: 30px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-subtitle {
+        font-size: 11px;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .about-section,
+    .contact-section {
+        padding: 60px 20px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-section h2,
+    .contact-section h2 {
+        font-size: 30px;
+    }
+}
